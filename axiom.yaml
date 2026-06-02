@@ -1,0 +1,10 @@
+name: axiom-official/ts-reflect
+version: 0.1.0
+language: typescript
+nodes:
+    - name: Identity
+      input: ProbeMsg
+      output: ProbeMsg
+    - name: ReflectionProbe
+      input: ProbeMsg
+      output: ProbeMsg
